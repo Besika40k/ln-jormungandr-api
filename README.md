@@ -4,7 +4,7 @@ Backend API for Jormungandr, built with [Laravel 13](https://laravel.com/docs).
 
 ## Requirements
 
-- PHP 8.3 or newer
+- PHP 8.4 or newer
 - [Composer](https://getcomposer.org)
 - Node.js and npm
 
